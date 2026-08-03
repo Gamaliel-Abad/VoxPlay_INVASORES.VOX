@@ -1,0 +1,35 @@
+ESCENA Nivel1 {
+
+    VARIABLE Niveles: 10
+    VARIABLE Vidas: 6
+    VARIABLE Skill: 10
+    
+
+    ACCION Izquierda {
+        ENTRADA TECLA: "A"
+        ENTRADA VOZ: "izquierda"
+    }
+    ACCION Derecha {
+        ENTRADA TECLA: "D"
+        ENTRADA VOZ: "derecha"
+    }
+    ACCION Arriba {
+        ENTRADA TECLA: "W"
+        ENTRADA VOZ: "sube"
+    }
+    ACCION Abajo {
+        ENTRADA TECLA: "S"
+        ENTRADA VOZ: "baja"
+    }
+    ACCION Disparar {
+        ENTRADA TECLA: "Space"
+        ENTRADA VOZ: "fuego"
+    }
+
+    ACCION Rafaga {
+        ENTRADA TECLA: "L"
+        ENTRADA VOZ: "comida"
+        ENTRADA VOZ: "ostia"
+        ENTRADA VOZ: "poder"
+    }
+}

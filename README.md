@@ -320,5 +320,3 @@ La abstracción resultante (configuración del juego en un archivo legible, inde
 ## 11. Autor
 
 **Gamaliel Abad** — diseño, arquitectura e implementación del lenguaje VoxPlay, del intérprete, del motor gráfico, del sistema de reconocimiento de voz y del motor de sonido.
-
-_Documento elaborado con fines de portafolio (CV)._
